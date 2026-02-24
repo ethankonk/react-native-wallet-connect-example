@@ -27,4 +27,4 @@ This command will move the starter code to the **app-example** directory and cre
 
 ## Demo
 
-<video src="demo/ScreenRecording_02-24-2026_10-53-02_1.mov" controls width="50%"></video>
+<video src="https://github.com/user-attachments/assets/099ecda5-82e8-4f5b-9ec7-6e36ce10a95a" controls width="50%"></video>
